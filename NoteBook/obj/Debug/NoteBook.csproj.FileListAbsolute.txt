@@ -1,0 +1,10 @@
+D:\vscode\NoteBook\NoteBook\bin\Debug\NoteBook.exe.config
+D:\vscode\NoteBook\NoteBook\bin\Debug\NoteBook.exe
+D:\vscode\NoteBook\NoteBook\bin\Debug\NoteBook.pdb
+D:\vscode\NoteBook\NoteBook\obj\Debug\NoteBook.csproj.AssemblyReference.cache
+D:\vscode\NoteBook\NoteBook\obj\Debug\NoteBook.Form1.resources
+D:\vscode\NoteBook\NoteBook\obj\Debug\NoteBook.Properties.Resources.resources
+D:\vscode\NoteBook\NoteBook\obj\Debug\NoteBook.csproj.GenerateResource.cache
+D:\vscode\NoteBook\NoteBook\obj\Debug\NoteBook.csproj.CoreCompileInputs.cache
+D:\vscode\NoteBook\NoteBook\obj\Debug\NoteBook.exe
+D:\vscode\NoteBook\NoteBook\obj\Debug\NoteBook.pdb
